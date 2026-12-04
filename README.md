@@ -2,6 +2,8 @@
 
 This directory contains the SQLite database deliverables for the **QA Assistant & Smart AI-Powered Bug Triage** system developed by team **Bug Busters1**.
 
+> **Note:** this repository holds the team's early database design prototype: 13 tables, written for the M3 database design. It is not the schema the MVP in [`qa-ai-bug-triage`](https://github.com/Bug-Busters1/qa-ai-bug-triage) runs on; that application creates a single `bugs` table through SQLAlchemy. The files here are kept as the design record.
+
 ## Overview
 
 The database layer is implemented on **SQLite 3** (`PRAGMA foreign_keys = ON`) to provide a lightweight, self-contained local database for development, manual QA validation, and automated testing.
