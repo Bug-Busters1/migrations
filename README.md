@@ -22,7 +22,7 @@ The database layer is implemented on **SQLite 3** (`PRAGMA foreign_keys = ON`) t
 * **Bug Tracking & AI Triage**
   * `bug_reports` — Reported defects, reproduction steps, severity, status workflow, and duplicate links
   * `bug_attachments` — Evidence files and logs attached to bug reports
-  * `ai_triage_results` — AI-suggested severity/priority, duplicate similarity scores, confidence scores, and reviewer approvals
+  * `ai_triage_results` — AI-suggested severity/priority, duplicate  similarity scores, confidence scores, and reviewer approvals
   * `bug_comments` — Discussion notes and internal triage comments per bug
   * `bug_audit_logs` — Audit trail tracking status, severity, and assignee changes
 * **Reporting & Metrics**
